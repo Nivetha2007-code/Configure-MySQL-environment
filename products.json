@@ -1,0 +1,82 @@
+[
+  {
+    "sku": "P001",
+    "name": "Rice Bag 5kg",
+    "category": "Grocery",
+    "price": 320,
+    "stock": 40,
+    "status": "available"
+  },
+  {
+    "sku": "P002",
+    "name": "Wheat Flour 1kg",
+    "category": "Grocery",
+    "price": 55,
+    "stock": 25,
+    "status": "available"
+  },
+  {
+    "sku": "P003",
+    "name": "Sunflower Oil 1L",
+    "category": "Grocery",
+    "price": 140,
+    "stock": 0,
+    "status": "out_of_stock"
+  },
+  {
+    "sku": "P004",
+    "name": "Notebook A4",
+    "category": "Stationery",
+    "price": 60,
+    "stock": 100,
+    "status": "available"
+  },
+  {
+    "sku": "P005",
+    "name": "Gel Pen Pack",
+    "category": "Stationery",
+    "price": 50,
+    "stock": 0,
+    "status": "out_of_stock"
+  },
+  {
+    "sku": "P006",
+    "name": "Tooth Paste",
+    "category": "Personal Care",
+    "price": 85,
+    "stock": 30,
+    "status": "available"
+  },
+  {
+    "sku": "P007",
+    "name": "Bath Soap",
+    "category": "Personal Care",
+    "price": 40,
+    "stock": 60,
+    "status": "available"
+  },
+  {
+    "sku": "P008",
+    "name": "Tea Powder 250g",
+    "category": "Grocery",
+    "price": 120,
+    "stock": 18,
+    "status": "available"
+  },
+  {
+    "sku": "P009",
+    "name": "Biscuit Pack",
+    "category": "Snacks",
+    "price": 20,
+    "stock": 80,
+    "status": "available"
+  },
+  {
+    "sku": "P010",
+    "name": "Chocolate Bar",
+    "category": "Snacks",
+    "price": 30,
+    "stock": 0,
+    "status": "out_of_stock"
+  }
+]

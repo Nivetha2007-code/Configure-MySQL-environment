@@ -1,0 +1,32 @@
+[
+  {
+    "orderId": "O001",
+    "customer": "Asha",
+    "sku": "P001",
+    "quantity": 1
+  },
+  {
+    "orderId": "O002",
+    "customer": "Bala",
+    "sku": "P004",
+    "quantity": 3
+  },
+  {
+    "orderId": "O003",
+    "customer": "Charan",
+    "sku": "P006",
+    "quantity": 2
+  },
+  {
+    "orderId": "O004",
+    "customer": "Deepa",
+    "sku": "P009",
+    "quantity": 5
+  },
+  {
+    "orderId": "O005",
+    "customer": "Elango",
+    "sku": "P002",
+    "quantity": 2
+  }
+]

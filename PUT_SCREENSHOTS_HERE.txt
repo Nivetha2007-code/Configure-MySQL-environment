@@ -1,0 +1,7 @@
+compass-connected.png
+import.png
+query-1.png
+query-2.png
+query-3.png
+index.png
+schema-tab.png
